@@ -1,29 +1,32 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#070a14" />
-  <title>經典紅綠金・童話聖誕夜</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#040711" />
+  <title>Merry Christmas</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <canvas id="scene" aria-label="經典紅綠金聖誕樹、馴鹿雪橇與雪人動畫"></canvas>
-  <div class="topline">
-    <div class="eyebrow">CLASSIC CHRISTMAS WONDERLAND</div>
+  <canvas id="scene" aria-label="Christmas Tree 3D Animation"></canvas>
+
+  <header class="topline">
+    <p class="eyebrow">WINTER · 2026</p>
     <h1>Merry Christmas</h1>
-    <div class="subtitle">鈴聲響起，願紅綠金的溫暖星光伴你度過美好冬夜</div>
-  </div>
+    <p class="subtitle">Warm wishes for a peaceful winter night</p>
+  </header>
+
   <div class="vignette"></div>
-  <div class="controls">
-    <button id="wishBtn" type="button">✦ 施放許願煙火</button>
-    <button id="rotateBtn" type="button">❄ 暫停旋轉</button>
-    <button id="snowBtn" type="button">✧ 關閉飄雪</button>
-    <button id="musicBtn" type="button">♫ 播放聖誕鈴聲</button>
-    <button id="fullscreenBtn" type="button">⛶ 全螢幕</button>
-  </div>
-  <div class="hint">點擊畫面：施放許願煙火<br>拖曳滑鼠：旋轉視角<br>滾輪：縮放畫面</div>
-  <div class="footer">MADE WITH THREE.JS · CLASSIC CHRISTMAS EDITION</div>
+
+  <nav class="controls" aria-label="Scene Controls">
+    <button id="wishBtn" type="button">Fireworks</button>
+    <button id="rotateBtn" type="button">Pause</button>
+    <button id="snowBtn" type="button">Snow Off</button>
+    <button id="musicBtn" type="button">Play Music</button>
+    <button id="fullscreenBtn" type="button">Fullscreen</button>
+  </nav>
+
+  <div class="hint" id="hintText">Click for fireworks · Drag to rotate · Scroll to zoom</div>
 
   <script type="module" src="main.js"></script>
 </body>
